@@ -1,5 +1,5 @@
 import utils
-import day_1, day_2
+import day_1, day_2, day_3
 
 def main():
     choice = input("Enter the day number for their solution: ")
@@ -8,8 +8,10 @@ def main():
         day1()
     elif choice == "2":
         day2()
+    elif choice == "3":
+        day3()
     else:
-        print("Invalid choice. Please enter a valid day number (1 or 2).")
+        print("Invalid choice. Please enter a valid day number (1, 2, or 3).")
 
 
 # * For day 1 -----------------------------------
@@ -36,6 +38,18 @@ def day2():
 
     result_2_2 = day_2.part2(input_data_2)
     print(f"Result for Day 2, Part 2: {result_2_2}")
+
+
+def day3():
+    # extracting input data for day 3
+    with open('inputs/day-3.txt', 'r') as file:
+        input_data_3 = [line.strip() for line in file.readlines()]
+
+    result_3_1 = day_3.part1(input_data_3)
+    print(f"Result for Day 3, Part 1: {result_3_1}")
+
+    result_3_2 = day_3.part2(input_data_3)
+    print(f"Result for Day 3, Part 2: {result_3_2}")
 
 if __name__ == "__main__":
     main()
