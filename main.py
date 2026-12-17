@@ -1,5 +1,5 @@
 import utils
-import day_1, day_2, day_3, day_4
+import day_1, day_2, day_3, day_4, day_5
 
 def main():
     choice = input("Enter the day number for their solution: ")
@@ -12,6 +12,8 @@ def main():
         day3()
     elif choice == "4":
         day4()
+    elif choice == "5":
+        day5()
     else:
         print("Invalid choice. Please enter a valid day number (1 - 4).")
 
@@ -42,6 +44,7 @@ def day2():
     print(f"Result for Day 2, Part 2: {result_2_2}")
 
 
+# * For day 3 -----------------------------------
 def day3():
     # extracting input data for day 3
     with open('inputs/day-3.txt', 'r') as file:
@@ -54,6 +57,7 @@ def day3():
     print(f"Result for Day 3, Part 2: {result_3_2}")
 
 
+# * For day 4 -----------------------------------
 def day4():
     # extracting input data for day 4
     with open('inputs/day-4.txt', 'r') as file:
@@ -64,6 +68,20 @@ def day4():
 
     result_4_2 = day_4.part2(input_data_4)
     print(f"Result for Day 4, Part 2: {result_4_2}")
+
+
+# * For day 5 -----------------------------------
+def day5():
+    # Extracting the input in the form of list of strings
+    with open('inputs/day-5.txt', 'r') as file:
+        line = file.readline()
+        input_data_5 = [button.strip() for button in line.split(" ")]
+
+    result_5_1 = day_5.part1(input_data_5)
+    print(f"Result for Day 5, Part 1: {result_5_1}")
+
+    result_5_2 = day_5.part2(input_data_5)
+    print(f"Result for Day 5, Part 2: {result_5_2}")
 
 
 if __name__ == "__main__":
